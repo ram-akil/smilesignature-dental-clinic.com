@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 1200" role="img" aria-labelledby="title desc">
+<title id="title">DENTAL CHAIR placeholder</title><desc id="desc">Replace with an actual dental chair photo</desc>
+<rect width="1000" height="1200" fill="#d9d9d2"/><circle cx="790" cy="220" r="260" fill="#ffffff" opacity=".18"/><circle cx="170" cy="1030" r="330" fill="#ffffff" opacity=".16"/>
+<path d="M0 850 Q250 650 500 850 T1000 820 V1200 H0Z" fill="#676d63" opacity=".10"/>
+<g fill="#676d63" text-anchor="middle" font-family="Arial,sans-serif"><text x="500" y="550" font-size="34" letter-spacing="8">DENTAL CHAIR</text><text x="500" y="600" font-size="17" letter-spacing="2">Replace with an actual dental chair photo</text><text x="500" y="665" font-size="13" letter-spacing="5">IMAGE PLACEHOLDER</text></g>
+</svg>
